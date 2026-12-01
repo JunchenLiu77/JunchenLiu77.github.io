@@ -133,3 +133,18 @@ h2 {
 span.highlight {
   background-color: #ffffd0;
 }
+/* publication rows: same vertical padding in both columns and no trailing paragraph margin,
+   so the gap between consecutive entries is the same whichever column is taller */
+table.pubs > tbody > tr > td {
+  padding-top: 25px !important;
+  padding-bottom: 25px !important;
+}
+
+table.pubs > tbody > tr > td > p:last-child {
+  margin-bottom: 0;
+}
+
+/* block images leave no space for text descenders under them */
+table.pubs img {
+  display: block;
+}
